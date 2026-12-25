@@ -10,7 +10,7 @@ h1,h2,h3{
         }
         a{
             text-decoration: none;
-            display: horizontal;
+            display: inline;
         }
         #paragraf1{
         color: hotpink;
