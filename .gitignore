@@ -1,0 +1,17 @@
+# Editör ve işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Web araçları
+node_modules/
+dist/
+
+# Gizli bilgiler
+.env
+
+# Günlük ve geçici dosyalar
+*.log
+*.tmp
